@@ -1,0 +1,8 @@
+{
+  "version": "0.5.0",
+  "author_url": "https://bfranca.dev",
+  "installs": [
+    { "browser": "chrome", "url": null },
+    { "browser": "firefox", "url": null }
+  ]
+}

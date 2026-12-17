@@ -1,0 +1,73 @@
+{
+  "hero": {
+    "title": "Abra o YouTube pela música, não pelas notícias",
+    "subtitle": "Calm Feed é uma extensão de navegador que silencia notícias, política, economia e catástrofes no YouTube, no X e no Instagram, para que pôr uma playlist ou ver o que os amigos andam fazendo não vire um doomscroll."
+  },
+  "showcases": [
+    {
+      "icon": "layers",
+      "title": "Primeiro palavras-chave, depois a sua própria IA",
+      "description": "Listas de temas em português e inglês e uma lista de canais de notícias e de política agem na hora. Uma IA opcional, rodando na sua própria GPU, julga então cada título: pega o clickbait que as palavras-chave deixam passar e libera os falsos alarmes delas. \"A guerra das formigas no meu jardim\" não é sobre guerra."
+    },
+    {
+      "icon": "levels",
+      "title": "Você escolhe quanto quer ver",
+      "description": "No nível mais baixo, um vídeo filtrado vira um cartão com título e canal. No médio você só vê quem postou, a não ser que siga a pessoa. No mais alto ele some. Os cartões mantêm o formato da página, todos deixam você ver o que está por baixo, e quando você marca algo como não alarmante, essa correção fica salva e nunca é desfeita."
+    },
+    {
+      "icon": "focus",
+      "title": "Modo foco, para quando você só quer música",
+      "description": "Tudo no YouTube que não for música ganha um cartão azul discreto: não é um aviso, só um \"agora não\". A música é reconhecida pela aparência, como playlists, mixes e clipes oficiais, e pela IA. Shorts e posts da comunidade também saem da frente."
+    },
+    {
+      "icon": "privacy",
+      "title": "Uma IA que fica no seu computador",
+      "description": "A IA roda num pequeno serviço no seu computador, com o Ollama na sua GPU. Ele só atende a sua própria máquina e recusa pedidos vindos de páginas da web. Descarregue o modelo com um clique quando precisar da GPU para jogar, e as palavras-chave assumem."
+    },
+    {
+      "icon": "phone",
+      "title": "No celular também",
+      "description": "O Calm Feed roda no Firefox para Android usando a IA do seu computador, por meio de um pequeno banco de dados Firebase que é seu. Os celulares procuram cada título ali primeiro e só perguntam ao computador sobre os novos."
+    }
+  ],
+  "features": {
+    "title": "E mais",
+    "items": [
+      {
+        "icon": "youtube",
+        "title": "YouTube",
+        "description": "Início, busca, barra lateral e páginas de canais. Um vídeo filtrado aberto por um link espera atrás de uma tela que pergunta se você quer voltar ou assistir mesmo assim."
+      },
+      {
+        "icon": "x",
+        "title": "X",
+        "description": "Todas as timelines. Posts citados, respostas e reposts seguem o post de onde vieram, e os assuntos do momento e as caixas de notícias ficam ocultos."
+      },
+      {
+        "icon": "instagram",
+        "title": "Instagram (experimental)",
+        "description": "Posts do feed, posts abertos e grades de fotos, julgados pela legenda e pelo texto que o Instagram lê na foto."
+      },
+      {
+        "icon": "shorts",
+        "title": "Sem Shorts",
+        "description": "Remova os Shorts de todo lugar e esconda os posts da comunidade dos canais, que o YouTube não deixa desligar."
+      },
+      {
+        "icon": "rage_bait",
+        "title": "Rage bait (experimental)",
+        "description": "Filtre também posts feitos para provocar raiva. A IA responde isso na mesma chamada, então não custa nada a mais."
+      },
+      {
+        "icon": "memory",
+        "title": "Julgado uma vez só",
+        "description": "Cada veredito fica guardado, então cada título é julgado uma única vez. Veja e corrija todos nas configurações."
+      }
+    ]
+  },
+  "install": {
+    "title": "Instale o Calm Feed",
+    "description": "O Calm Feed ainda está sendo construído e não está nas lojas. A IA local é opcional e roda no Linux com o Ollama; sem ela, as palavras-chave e as listas de canais decidem."
+  },
+  "footer": "Calm Feed, feito por Brunno França."
+}

@@ -1,0 +1,73 @@
+{
+  "hero": {
+    "title": "Open YouTube for music, not for the news",
+    "subtitle": "Calm Feed is a browser extension that quiets news, politics, economy and doom content on YouTube, X and Instagram, so putting on a playlist or checking on friends doesn't turn into a doomscroll."
+  },
+  "showcases": [
+    {
+      "icon": "layers",
+      "title": "Keywords first, your own AI second",
+      "description": "Topic lists in English and Portuguese and a list of news and political channels act instantly. An optional AI, running on your own GPU, then judges each title: it catches the clickbait the keywords miss, and lets their false alarms through. \"Ant wars in my garden\" is not about war."
+    },
+    {
+      "icon": "levels",
+      "title": "You choose how much you see",
+      "description": "On Low, a filtered video becomes a card with its title and channel. On Medium you only see who posted it, unless you follow them. On High it's gone. Cards keep the page's shape, every one has Show, and Not alarming is saved as your correction, never overridden."
+    },
+    {
+      "icon": "focus",
+      "title": "Focus mode, for when you only want music",
+      "description": "Everything on YouTube that isn't music gets a quiet blue card: not a warning, just \"not now\". Music is recognised by its look, such as playlists, mixes and official videos, and by the AI. Shorts and community posts step aside too."
+    },
+    {
+      "icon": "privacy",
+      "title": "An AI that stays on your computer",
+      "description": "The AI runs in a small service on your computer, with Ollama on your GPU. It only listens to your own machine and refuses requests from web pages. Unload the model with one click when you need the GPU for games, and keywords take over."
+    },
+    {
+      "icon": "phone",
+      "title": "On your phone too",
+      "description": "Calm Feed runs on Firefox for Android using your computer's AI, through a small Firebase database that you own. Phones look every title up there first and only ask the computer about new ones."
+    }
+  ],
+  "features": {
+    "title": "Everything else",
+    "items": [
+      {
+        "icon": "youtube",
+        "title": "YouTube",
+        "description": "Home, search, the sidebar and channel pages. A filtered video opened from a link waits behind a screen with Go back and Watch anyway."
+      },
+      {
+        "icon": "x",
+        "title": "X",
+        "description": "Every timeline. Quoted posts, replies and reposts follow the post they come from, and trends and news boxes are hidden."
+      },
+      {
+        "icon": "instagram",
+        "title": "Instagram (experimental)",
+        "description": "Feed posts, opened posts and photo grids, judged by their caption and by the text Instagram reads in the photo."
+      },
+      {
+        "icon": "shorts",
+        "title": "Shorts off",
+        "description": "Remove Shorts everywhere, and hide channels' community posts, which YouTube has no setting for."
+      },
+      {
+        "icon": "rage_bait",
+        "title": "Rage bait (experimental)",
+        "description": "Also filter posts made to provoke anger. The AI answers it in the same call, so it costs nothing extra."
+      },
+      {
+        "icon": "memory",
+        "title": "Judged once",
+        "description": "Every verdict is remembered, so each title is judged only once. Browse and fix them in the settings."
+      }
+    ]
+  },
+  "install": {
+    "title": "Install Calm Feed",
+    "description": "Calm Feed is still being built and isn't in the stores yet. The local AI is optional and runs on Linux with Ollama; without it, keywords and channel lists decide."
+  },
+  "footer": "Calm Feed, made by Brunno França."
+}

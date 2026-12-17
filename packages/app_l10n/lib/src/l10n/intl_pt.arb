@@ -1,0 +1,46 @@
+{
+    "locale_name": "Português",
+    "locale": "PT",
+    "calm_feed": "Calm Feed",
+    "language": "Idioma",
+    "switch_to_the_light_theme": "Mudar para o tema claro",
+    "switch_to_the_dark_theme": "Mudar para o tema escuro",
+    "features": "Recursos",
+    "install": "Instalar",
+    "see_how_to_install": "Veja como instalar",
+    "on_the_computer": "No computador",
+    "on_the_computer_and_on_android": "No computador e no Android",
+    "add_to_x": "Adicionar ao {x}",
+    "@add_to_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "coming_soon": "Em breve",
+    "version_x": "Versão {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "visit_the_author_s_site": "Visite o site do autor",
+    "could_not_load_the_page": "Não foi possível carregar a página",
+    "try_again": "Tentar de novo",
+    "potentially_alarming": "Potencialmente alarmante",
+    "not_alarming": "Não é alarmante",
+    "show": "Mostrar",
+    "lo_fi_beats_to_study_to": "Lo-fi para estudar",
+    "calm_beats": "Calm Beats",
+    "ant_wars_in_my_garden": "A guerra das formigas no meu jardim",
+    "backyard_nature": "Natureza no Quintal",
+    "easy_sourdough_at_home": "Pão de fermentação natural fácil",
+    "home_kitchen": "Cozinha de Casa",
+    "live_piano_session": "Piano ao vivo",
+    "keys_and_coffee": "Teclas & Café",
+    "a_news_channel": "Um canal de notícias",
+    "a_politics_channel": "Um canal de política"
+}

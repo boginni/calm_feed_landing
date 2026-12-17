@@ -1,0 +1,16 @@
+enum LandingIconEnum {
+  layers,
+  levels,
+  focus,
+  phone,
+  privacy,
+  youtube,
+  x,
+  instagram,
+  shorts,
+  rageBait,
+  corrections,
+  memory,
+  keywords,
+  other,
+}

@@ -1,0 +1,46 @@
+{
+    "locale_name": "English",
+    "locale": "EN",
+    "calm_feed": "Calm Feed",
+    "language": "Language",
+    "switch_to_the_light_theme": "Switch to the light theme",
+    "switch_to_the_dark_theme": "Switch to the dark theme",
+    "features": "Features",
+    "install": "Install",
+    "see_how_to_install": "See how to install",
+    "on_the_computer": "On the computer",
+    "on_the_computer_and_on_android": "On the computer and on Android",
+    "add_to_x": "Add to {x}",
+    "@add_to_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "coming_soon": "Coming soon",
+    "version_x": "Version {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "visit_the_author_s_site": "Visit the author's site",
+    "could_not_load_the_page": "Could not load the page",
+    "try_again": "Try again",
+    "potentially_alarming": "Potentially alarming",
+    "not_alarming": "Not alarming",
+    "show": "Show",
+    "lo_fi_beats_to_study_to": "Lo-fi beats to study to",
+    "calm_beats": "Calm Beats",
+    "ant_wars_in_my_garden": "Ant wars in my garden",
+    "backyard_nature": "Backyard Nature",
+    "easy_sourdough_at_home": "Easy sourdough at home",
+    "home_kitchen": "Home Kitchen",
+    "live_piano_session": "Live piano session",
+    "keys_and_coffee": "Keys & Coffee",
+    "a_news_channel": "A news channel",
+    "a_politics_channel": "A politics channel"
+}
