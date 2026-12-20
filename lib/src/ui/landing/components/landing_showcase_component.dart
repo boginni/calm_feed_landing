@@ -49,12 +49,14 @@ class LandingShowcaseComponent extends StatelessWidget {
       icon: showcase.icon,
     );
 
+    final isIllustrationLast = !isIllustrationFirst;
+
     return Row(
       spacing: 64,
       children: [
         if (isIllustrationFirst) Expanded(flex: 2, child: illustration),
         Expanded(flex: 3, child: texts),
-        if (!isIllustrationFirst) Expanded(flex: 2, child: illustration),
+        if (isIllustrationLast) Expanded(flex: 2, child: illustration),
       ],
     );
   }

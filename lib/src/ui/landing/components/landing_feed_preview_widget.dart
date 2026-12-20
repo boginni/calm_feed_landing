@@ -6,7 +6,7 @@ import 'landing_grid_widget.dart';
 import 'landing_preview_filtered_tile.dart';
 import 'landing_preview_video_tile.dart';
 
-/// A drawing of a video feed where Calm Feed covered two videos.
+/// A drawing of a feed where [LandingPreviewFilteredTile] covers two videos.
 class LandingFeedPreviewWidget extends StatelessWidget {
   const LandingFeedPreviewWidget({super.key});
 

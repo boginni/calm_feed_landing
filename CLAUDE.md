@@ -25,7 +25,7 @@ The hand-written base (`ui/app`, `ui/landing`, `domain`, `external`, and `packag
 
 ```bash
 flutter pub get
-dart analyze                      # also runs architecture_lints; 5 known lints (class_says_what, avoid_widget_methods) in the template's interceptor and design-system atoms
+dart analyze                      # also runs architecture_lints; 4 known lints, see lint_implementation.md (assets_in_assets_package for github_files, name_what_it_is on a setter, doc_comment_shape on the generated app_assets barrel, avoid_widget_methods on ThemeRegistryWidget.of)
 flutter test                      # all passing
 flutter test --update-goldens
 flutter run -d chrome --dart-define-from-file=debug.env      # this folder's texts
@@ -112,10 +112,10 @@ Every screen must open from a URL alone, like a web app.
 - Navigate with typed routes (`context.goToRoute(XRoute(...))`, `context.pushRoute(...)`), never raw paths.
 
 ### Dependency injection
-- Register datasources and repositories in `AppDependencies._registerAll` as `registerFactory<Interface>(() => Impl(i.get(), ...))`. Never controllers or stores; routes build those, and `main.dart` the app-wide ones.
+- Register datasources and repositories in `AppDependencies._registerAll` as `registerFactory<Interface>(() => Impl(locator.get(), ...))`. Never controllers or stores; routes build those, and `main.dart` the app-wide ones.
 - Debug/mock variants are chosen at registration by an `EnvironmentSettings` flag, never `if (mock)` inside production classes.
 - **Scoped containers:** a route group can own a `GetIt.asNewInstance()` container for things shared only within it. New contexts with shared state get `<context>_dependencies.dart` next to their routes file.
-- **Locator-resolved dependencies are positional, interface-typed params** in every layer: `DeviceRuntimeRepositoryImpl(i.get())`, `LandingController(AppDependencies.get(), AppDependencies.get(), store: store, ...)`. Everything the caller builds or chooses (stores, child controllers, `appController`, route params) is `required` named.
+- **Locator-resolved dependencies are positional, interface-typed params** in every layer: `DeviceRuntimeRepositoryImpl(locator.get())`, `LandingController(AppDependencies.get(), AppDependencies.get(), store: store, ...)`. Everything the caller builds or chooses (stores, child controllers, `appController`, route params) is `required` named.
 - **Only routes use a service locator.** Exceptions: the containers' own registration and bootstrap in `main.dart`. Deeper dependencies are passed through constructors from the route.
 - **Defaults come through the constructor, not from statics.** A value a class uses that could ever vary (a timeout, a page size, a delay) is a constructor parameter with a default (`this.pageSize = 20`), not a `static const` read inside the class, so callers and tests can change it.
 

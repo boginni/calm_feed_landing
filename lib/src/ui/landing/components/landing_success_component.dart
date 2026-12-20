@@ -46,6 +46,7 @@ class LandingSuccessComponent extends StatelessWidget {
                 onInstallPressed: onInstallPressed,
               ),
             ),
+
             for (var i = 0; i < texts.showcases.length; i++)
               LandingSectionWidget(
                 color: i.isEven ? alternateColor : null,
@@ -54,6 +55,7 @@ class LandingSuccessComponent extends StatelessWidget {
                   isIllustrationFirst: i.isEven,
                 ),
               ),
+
             LandingSectionWidget(
               key: featuresKey,
               color: texts.showcases.length.isEven ? alternateColor : null,

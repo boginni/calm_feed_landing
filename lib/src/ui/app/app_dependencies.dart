@@ -22,29 +22,27 @@ class AppDependencies {
     _registerAll(_app);
   }
 
-  /// `Settings` is a singleton: it holds the values, and the ones waiting to be
-  /// saved.
-  static void _registerAll(GetIt i) {
+  static void _registerAll(GetIt locator) {
     const environment = EnvironmentSettings();
     final dio = Dio();
 
     dio.interceptors.add(DioFailureHandlingInterceptor(environment));
 
-    i.registerSingleton(environment);
+    locator.registerSingleton(environment);
 
-    i.registerSingleton(dio);
+    locator.registerSingleton(dio);
 
-    i.registerFactory(
+    locator.registerFactory(
       () => const DeviceRuntimeDatasource(),
     );
 
-    i.registerFactory<DeviceRuntimeRepository>(
+    locator.registerFactory<DeviceRuntimeRepository>(
       () => DeviceRuntimeRepositoryImpl(
-        i.get(),
+        locator.get(),
       ),
     );
 
-    i.registerFactory<LandingRepository>(() {
+    locator.registerFactory<LandingRepository>(() {
       final bundledDatasource = LandingDatasource(
         BundledRepositoryFilesDatasource(rootBundle),
       );
@@ -57,7 +55,7 @@ class AppDependencies {
       );
     });
 
-    i.registerFactory<SettingsDatasource>(() {
+    locator.registerFactory<SettingsDatasource>(() {
       final preferences = SharedPreferencesAsync();
 
       return JsonTextSettingsDatasource(
@@ -66,8 +64,13 @@ class AppDependencies {
       );
     });
 
-    i.registerLazySingleton(
-      () => Settings(i.get(), plugins: const [AppearanceSettings()]),
+    _registerSettings(locator);
+  }
+
+  /// Registers one [Settings], as it holds the values waiting to be saved.
+  static void _registerSettings(GetIt locator) {
+    locator.registerLazySingleton(
+      () => Settings(locator.get(), plugins: const [AppearanceSettings()]),
     );
   }
 

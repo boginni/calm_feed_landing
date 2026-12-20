@@ -9,8 +9,9 @@ class LandingPreviewChannelRowWidget extends StatelessWidget {
     required this.channel,
   });
 
-  /// Null when the card hides the title, as on Medium for a channel you don't
-  /// follow.
+  /// The video's title above [channel], null when the extension hides it.
+  ///
+  /// QUIRK: the extension hides it on Medium, for a channel you don't follow.
   final String? title;
   final String channel;
 

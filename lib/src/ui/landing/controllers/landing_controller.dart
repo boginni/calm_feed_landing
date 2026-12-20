@@ -31,15 +31,16 @@ class LandingController {
     settings.set(AppearanceSettings.themeMode, themeMode);
   }
 
-  /// Shows what the page was built with at once, then what is on GitHub now.
+  /// Shows [LandingRepository.getBundledLanding] at once, then
+  /// [LandingRepository.getLatestLanding].
   Future<void> loadLanding(String languageCode) async {
-    store.requestedLanguageCode = languageCode;
+    store.lastRequestedLanguageCode = languageCode;
 
     final bundledResult = await landingRepository.getBundledLanding(
       languageCode,
     );
 
-    if (store.requestedLanguageCode != languageCode) {
+    if (store.lastRequestedLanguageCode != languageCode) {
       return;
     }
 
@@ -56,7 +57,7 @@ class LandingController {
       latestResult.failure.throwError();
     }
 
-    if (store.requestedLanguageCode != languageCode) {
+    if (store.lastRequestedLanguageCode != languageCode) {
       return;
     }
 

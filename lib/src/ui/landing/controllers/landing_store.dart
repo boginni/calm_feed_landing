@@ -10,8 +10,7 @@ class LandingStore extends ChangeNotifier
   final featuresKey = GlobalKey();
   final installKey = GlobalKey();
 
-  /// The language asked for last. An answer for any other comes too late.
-  String? requestedLanguageCode;
+  String? lastRequestedLanguageCode;
 
   LandingStoreState _state = LandingStoreState.initial();
 

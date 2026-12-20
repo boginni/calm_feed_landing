@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../app/extensions/context_extensions.dart';
 
-/// Looks like the extension's button, but does nothing: the feed is a drawing.
 class LandingPreviewButtonWidget extends StatelessWidget {
   const LandingPreviewButtonWidget({
     super.key,

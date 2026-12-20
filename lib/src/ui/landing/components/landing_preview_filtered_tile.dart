@@ -5,7 +5,8 @@ import '../../app/extensions/context_extensions.dart';
 import 'landing_preview_button_widget.dart';
 import 'landing_preview_channel_row_widget.dart';
 
-/// Calm Feed's card over a video it filtered, as the extension draws it.
+/// A copy of the extension's card over a filtered video, with
+/// [LandingPreviewButtonWidget]s.
 class LandingPreviewFilteredTile extends StatelessWidget {
   const LandingPreviewFilteredTile({super.key, required this.channel});
 

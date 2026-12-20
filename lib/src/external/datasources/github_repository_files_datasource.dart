@@ -8,9 +8,9 @@ class GithubRepositoryFilesDatasource implements RepositoryFilesDatasource {
   final Dio dio;
 
   @override
-  Future<String> readText(String path) async {
+  Future<String> readText(String pathFromRoot) async {
     final response = await dio.get<String>(
-      '/$path',
+      '/$pathFromRoot',
       options: Options(responseType: ResponseType.plain),
     );
 

@@ -5,7 +5,8 @@ class LandingIconModel {
 
   final Object? name;
 
-  /// An icon this version of the page doesn't know is [LandingIconEnum.other].
+  /// Returns the [LandingIconEnum], or [LandingIconEnum.other] for one this
+  /// page doesn't know.
   LandingIconEnum toEntity() {
     return switch (name) {
       'layers' => LandingIconEnum.layers,

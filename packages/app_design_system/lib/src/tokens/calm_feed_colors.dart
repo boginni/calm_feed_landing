@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// The Calm Feed palette: green primary, amber secondary, teal tertiary.
+/// The Calm Feed [ColorScheme]: green primary, amber secondary, teal tertiary.
 ///
 /// The roles it doesn't set (the surface containers, fixed colors, dim and
 /// bright surfaces) come from [ColorScheme.fromSeed] with the same green, so

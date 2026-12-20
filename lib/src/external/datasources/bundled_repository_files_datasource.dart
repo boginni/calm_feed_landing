@@ -8,5 +8,6 @@ class BundledRepositoryFilesDatasource implements RepositoryFilesDatasource {
   final AssetBundle assets;
 
   @override
-  Future<String> readText(String path) => assets.loadString(path);
+  Future<String> readText(String pathFromRoot) =>
+      assets.loadString(pathFromRoot);
 }

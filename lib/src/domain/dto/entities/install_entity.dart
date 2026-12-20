@@ -5,6 +5,6 @@ class InstallEntity {
 
   final BrowserEnum browser;
 
-  /// Null until the extension is in that browser's store.
+  /// The extension's page in the [browser]'s store, null until published there.
   final String? url;
 }

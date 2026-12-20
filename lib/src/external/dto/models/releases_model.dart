@@ -9,17 +9,19 @@ class ReleasesModel extends ReleasesEntity {
     required super.installs,
   });
 
-  /// Browsers this version of the page doesn't know are left out.
   factory ReleasesModel.fromJson(Map<String, dynamic> json) {
     final knownBrowsers = BrowserEnum.values.asNameMap();
+    final installs = json['installs'] as List;
+    final installsOfKnownBrowsers = installs.where(
+      (install) => knownBrowsers.containsKey(install['browser']),
+    );
 
     return ReleasesModel(
       version: json['version'],
       authorUrl: json['author_url'],
       installs: [
-        for (final install in json['installs'] as List)
-          if (knownBrowsers.containsKey(install['browser']))
-            InstallModel.fromJson(install),
+        for (final install in installsOfKnownBrowsers)
+          InstallModel.fromJson(install),
       ],
     );
   }
