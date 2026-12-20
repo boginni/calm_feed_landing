@@ -12,13 +12,12 @@ class AppWidget extends StatefulWidget {
   const AppWidget({
     super.key,
     required this.controller,
-    this.seedColor = const Color(0xFF2F6B4F),
+    this.colors = const CalmFeedColors(),
   });
 
   final AppController controller;
 
-  /// The green of the extension's own pages and cards.
-  final Color seedColor;
+  final CalmFeedColors colors;
 
   @override
   State<AppWidget> createState() => _AppWidgetState();
@@ -57,15 +56,12 @@ class _AppWidgetState extends State<AppWidget> {
 
   ThemeData get lightTheme => ThemeData(
     useMaterial3: true,
-    colorScheme: ColorScheme.fromSeed(seedColor: widget.seedColor),
+    colorScheme: widget.colors.light,
   ).withAppTheme();
 
   ThemeData get darkTheme => ThemeData(
     useMaterial3: true,
-    colorScheme: ColorScheme.fromSeed(
-      seedColor: widget.seedColor,
-      brightness: Brightness.dark,
-    ),
+    colorScheme: widget.colors.dark,
   ).withAppTheme();
 
   @override

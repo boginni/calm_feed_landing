@@ -7,9 +7,40 @@ extension AppThemeExtension on ThemeData {
       textTheme: usesCustomFont
           ? GoogleFonts.poppinsTextTheme(textTheme)
           : textTheme,
-      appBarTheme: const AppBarTheme(
+      appBarTheme: AppBarTheme(
         elevation: 0,
+        scrolledUnderElevation: 0,
+        backgroundColor: colorScheme.surfaceContainer,
+        surfaceTintColor: colorScheme.surfaceContainer,
+        iconTheme: IconThemeData(color: colorScheme.primary),
+        shape: Border(
+          bottom: BorderSide(color: colorScheme.outlineVariant, width: 0.5),
+        ),
       ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor: colorScheme.surfaceContainer,
+        surfaceTintColor: colorScheme.surfaceContainer,
+        iconTheme: WidgetStateProperty.resolveWith((states) {
+          final isSelected = states.contains(WidgetState.selected);
+
+          return isSelected ? IconThemeData(color: colorScheme.primary) : null;
+        }),
+      ),
+      segmentedButtonTheme: SegmentedButtonThemeData(
+        style: ButtonStyle(
+          foregroundColor: WidgetStateProperty.resolveWith((states) {
+            final isSelected = states.contains(WidgetState.selected);
+
+            return isSelected ? colorScheme.primary : colorScheme.onSurface;
+          }),
+          backgroundColor: WidgetStateProperty.resolveWith((states) {
+            final isSelected = states.contains(WidgetState.selected);
+
+            return isSelected ? colorScheme.primaryContainer : null;
+          }),
+        ),
+      ),
+      dialogTheme: DialogThemeData(surfaceTintColor: colorScheme.surface),
       inputDecorationTheme: InputDecorationThemeData(
         filled: true,
         fillColor: colorScheme.surfaceContainerHighest,
